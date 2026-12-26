@@ -1,0 +1,31 @@
+SOURCES_C   := $(DEPS_DIR)/miniz/miniz.c \
+
+SOURCES_CXX := $(CORE_DIR)/libretro.cpp \
+               $(SOURCE_DIR)/Adam.cpp \
+               $(SOURCE_DIR)/AdamMedia.cpp \
+               $(SOURCE_DIR)/AdamNet.cpp \
+               $(SOURCE_DIR)/GearcolecoCore.cpp \
+               $(SOURCE_DIR)/Memory.cpp \
+               $(SOURCE_DIR)/Processor.cpp \
+               $(SOURCE_DIR)/TMS9918A.cpp \
+               $(SOURCE_DIR)/F18A.cpp \
+               $(SOURCE_DIR)/F18A_enhancements.cpp \
+               $(SOURCE_DIR)/F18AGPU.cpp \
+               $(SOURCE_DIR)/Audio.cpp \
+               $(SOURCE_DIR)/AY8910.cpp \
+               $(SOURCE_DIR)/Input.cpp \
+               $(SOURCE_DIR)/KeyMap.cpp \
+               $(SOURCE_DIR)/KeyMapper.cpp \
+               $(SOURCE_DIR)/OsdCanvas.cpp \
+               $(SOURCE_DIR)/Cartridge.cpp \
+               $(SOURCE_DIR)/ColecoVisionIOPorts.cpp \
+               $(SOURCE_DIR)/opcodes.cpp \
+               $(SOURCE_DIR)/opcodes_cb.cpp \
+               $(SOURCE_DIR)/opcodes_ed.cpp \
+               $(SOURCE_DIR)/TraceLogger.cpp \
+               $(SOURCE_DIR)/Profiler.cpp \
+               $(SOURCE_DIR)/VgmRecorder.cpp \
+               $(SOURCE_DIR)/audio/Blip_Buffer.cpp \
+               $(SOURCE_DIR)/audio/Effects_Buffer.cpp \
+               $(SOURCE_DIR)/audio/Sms_Apu.cpp \
+               $(SOURCE_DIR)/audio/Multi_Buffer.cpp
